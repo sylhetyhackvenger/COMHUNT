@@ -1,4 +1,4 @@
-![Banner 1](assets/1.png)
+![Banner 1](assets/file_00000000e088820b8e54ae88c99c456d.png)
 
 <div align="center">
 
