@@ -1,16 +1,48 @@
-COMHUNT 🎯
+
 
 <div align="center">
 
-### OSINT Comment Harvester & Threat Intelligence Platform
+# 🔎 COMHUNT
 
-https://img.shields.io/badge/Python-3.9%2B-blue.svg
-https://img.shields.io/badge/License-MIT-yellow.svg
-https://img.shields.io/badge/Maintained-Yes-green.svg
-https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey.svg
-https://img.shields.io/badge/Author-SYLHETYHACKVENGER-red.svg
+### ADVANCED SOCIAL MEDIA COMMENTS RECONNAISSANCE & INTELLIGENCE TOOLKIT
+
+<img src="https://img.shields.io/badge/COMHUNT-INTELLIGENCE%20ENGINE-0D47A1?style=for-the-badge&logo=github&logoColor=white" alt="COMHUNT">
+<img src="https://img.shields.io/badge/OSINT-RESEARCH-7C3AED?style=for-the-badge" alt="OSINT">
+<img src="https://img.shields.io/badge/SECURITY-AUTHORIZED%20TESTING-DC2626?style=for-the-badge" alt="Authorized Testing">
+<img src="https://img.shields.io/badge/RECONNAISSANCE-INTELLIGENCE-2563EB?style=flat-square" alt="Reconnaissance">
+<img src="https://img.shields.io/badge/INFORMATION-GATHERING-0891B2?style=flat-square" alt="Information Gathering">
+<img src="https://img.shields.io/badge/OSINT-DATA%20DISCOVERY-7C3AED?style=flat-square" alt="OSINT Discovery">
+<img src="https://img.shields.io/badge/ANALYSIS-INTELLIGENCE-0EA5E9?style=flat-square" alt="Analysis">
+<img src="https://img.shields.io/badge/REPORTING-STRUCTURED-16A34A?style=flat-square" alt="Reporting">
+<img src="https://img.shields.io/badge/PRIVACY-SECURITY%20AWARE-059669?style=flat-square" alt="Privacy">
+<img src="https://img.shields.io/badge/TESTING-AUTHORIZED%20ONLY-DC2626?style=flat-square" alt="Testing">
+<img src="https://img.shields.io/badge/WORKFLOW-MODULAR-9333EA?style=flat-square" alt="Modular Workflow">
+<img src="https://img.shields.io/github/stars/sylhetyhackvenger/COMHUNT?style=for-the-badge&logo=github&color=F59E0B" alt="Stars">
+<img src="https://img.shields.io/github/forks/sylhetyhackvenger/COMHUNT?style=for-the-badge&logo=github&color=8B5CF6" alt="Forks">
+<img src="https://img.shields.io/github/issues/sylhetyhackvenger/COMHUNT?style=for-the-badge&color=EF4444" alt="Issues">
+
+<br>
+
+<img src="https://img.shields.io/github/last-commit/sylhetyhackvenger/COMHUNT?style=for-the-badge&color=06B6D4" alt="Last Commit">
+<img src="https://img.shields.io/github/repo-size/sylhetyhackvenger/COMHUNT?style=for-the-badge&color=475569" alt="Repository Size">
+<img src="https://img.shields.io/github/languages/count/sylhetyhackvenger/COMHUNT?style=for-the-badge&color=0891B2" alt="Languages">
+
+<br><br>
+<strong>DISCOVER • COLLECT • ANALYZE • DOCUMENT</strong>
+
+<p>
+An intelligence-focused reconnaissance toolkit for
+authorized security research and information analysis.
+</p>
+
+<sub>OSINT • RECONNAISSANCE • INTELLIGENCE • SECURITY RESEARCH</sub>
 
 </div>
+
+### OSINT Comment Harvester & Threat Intelligence Platform
+
+
+
 
 ---
 
